@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Dataset (SAGES CVS Challenge 2025 — not redistributable)
+Sages_Challenge_2025/
+data/
+
+# Checkpoints, logs, outputs
+checkpoint/
+checkpoints/
+results/
+*.pth
+*.pt
+*.ckpt
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
